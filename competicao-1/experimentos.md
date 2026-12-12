@@ -1,5 +1,7 @@
 # Registro de experimentos
 
+**Reprodução na S005.** As cinco métricas por fold, a Accuracy OOF e as previsões de C1-E001 e C1-E002 coincidiram exatamente com a S004 no novo ambiente do projeto. Os identificadores, as partições e os resultados históricos foram preservados. [Verificação da reprodução](../registros/sessoes/2026-12-11-S005.md#reprodução-da-s004)
+
 ## S004 · Primeira comparação · 11/12/2026
 
 Sessão [S004](../registros/sessoes/2026-12-11-S004.md). Execução local em CPU, com um thread de BLAS/OpenMP e sem busca de hiperparâmetros. O tempo por modelo mede ajuste e previsão nos cinco folds. O log inclui tempo total e memória de pico do processo.

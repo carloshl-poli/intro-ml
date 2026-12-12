@@ -14,6 +14,14 @@ O encerramento das duas competições e o prazo da entrega acadêmica ocorrem em
 
 As páginas de avaliação consultadas em 11/12/2026 indicavam até 5 pontos para código, 2 para relatório e 3 para desempenho, com fórmula `3 × (n − p + 1) / n`, em que `n` é o número de participantes e `p` é a posição no ranking. Para o planejamento, considerar a orientação posterior do usuário de que o ranking vale 20% da nota, com 2 pontos para o primeiro lugar. A divergência de pontuação exige confirmação atualizada do professor antes de estimar a nota ou afirmar a composição definitiva.
 
+### 1.1. Operação do projeto a partir da S006
+
+A partir da sessão S006, o Codex é o agente principal de execução do projeto. O usuário inicia cada etapa diretamente no Codex. O `AGENTS.md`, os arquivos do repositório e os registros de sessão e decisões fornecem o contexto de trabalho. O fluxo dispensa preparar prompts ou transportar resultados entre o ChatGPT e o Codex.
+
+Dentro do escopo autorizado para a sessão, o Codex mantém o contexto, planeja as etapas, investiga os dados, implementa scripts, executa e avalia experimentos, documenta o trabalho científico, mantém a trilha de auditoria e recomenda as próximas ações. Ao encerrar, deixa resultados e pendências no repositório para a sessão seguinte.
+
+Solicitar autorização explícita para cada submissão ao Kaggle, envio de e-mail, publicação externa de artefatos, instalação de novas dependências e operação destrutiva ou irreversível. Para treinamento ou buscas de custo computacional relevante, informar o orçamento e seguir os limites da seção 11. A autorização de instalação da S005 se aplica àquela sessão. O início da S006 e a execução do backlog dependem de solicitação do usuário. [Decisão D003](registros/decisoes.md#d003--operação-do-projeto-pelo-codex)
+
 ## 2. Competições e contratos de dados
 
 | Diretório       | Competição oficial                                                                               | Problema                                                                    | Métrica              | Arquivo de submissão                                                                                           |

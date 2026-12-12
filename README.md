@@ -3,22 +3,38 @@
 - [Trabalho 1 · Crédito](competicao-1/README.md)
 - [Trabalho 2 · Imóveis](competicao-2/README.md)
 - [Sessão S004 · EDA, geografia e baselines](registros/sessoes/2026-12-11-S004.md)
+- [Sessão S005 · Ambiente, reprodução e transição operacional](registros/sessoes/2026-12-11-S005.md)
+
+## Ambiente local
+
+Os dois trabalhos usam o mesmo `.venv` com **Python 3.12.3**, **NumPy 2.4.4**, **SciPy 1.17.1** e **scikit-learn 1.8.0**. O [requirements.lock](requirements.lock) fixa também as dependências transitivas que foram instaladas. O pip é provisionado na criação do ambiente.
+
+Na raiz do projeto, confirme a versão antes de criar o ambiente. Se `.venv` já existir, confira suas versões e dependências.
+
+```sh
+python3.12 --version
+if [ ! -e .venv ]; then
+  python3.12 -m venv .venv
+fi
+source .venv/bin/activate
+python -m pip install -r requirements.lock
+python -m pip check
+```
+
+A EDA usa **Gnuplot** para gerar gráficos SVG. É uma dependência externa, disponível no `PATH` durante essa etapa. A versão da execução original foi 6.0 patchlevel 0. As baselines usam apenas o ambiente Python.
 
 ## Reprodução da primeira etapa
-
-A execução da S004 usou Python 3.12.3, NumPy 2.4.4, SciPy 1.17.1, scikit-learn 1.8.0 e Gnuplot 6.0. O interpretador padrão do projeto estava sem scikit-learn. Os comandos abaixo usam o interpretador já disponível no ambiente de `marker-pdf`, sem modificar seus pacotes. Em outra máquina, aponte `EEL891_PYTHON` para um interpretador com essas versões.
 
 Os originais ficam em `data/` de cada trabalho. As competições usam nomes de arquivo iguais. As somas SHA-256 do download e as comparações de integridade constam no registro da S004.
 
 ```sh
-export EEL891_PYTHON="$HOME/.local/share/pipx/venvs/marker-pdf/bin/python"
 export OPENBLAS_NUM_THREADS=1
 export OMP_NUM_THREADS=1
 
 for trabalho in 1 2; do
-  "$EEL891_PYTHON" -B scripts/eda.py "$trabalho"
-  "$EEL891_PYTHON" -B scripts/baselines.py "$trabalho" --congelar
-  "$EEL891_PYTHON" -B scripts/baselines.py "$trabalho"
+  .venv/bin/python -B scripts/eda.py "$trabalho"
+  .venv/bin/python -B scripts/baselines.py "$trabalho" --congelar
+  .venv/bin/python -B scripts/baselines.py "$trabalho"
 done
 ```
 
