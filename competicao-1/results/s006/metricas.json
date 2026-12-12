@@ -1,0 +1,106 @@
+{
+  "ambiente": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "treino_sha256": "883349f6415e1e5f89550de5c78694a05642857d8488cd249397e34b153fbbe0",
+  "partições_originais_sha256": "c5bab0deb746e81c9429cd5628e2c8a62d0d4c60697ec7526467ba87cae08a3c",
+  "código_sha256": {
+    "s006.py": "0bf77c328c43999b20477c92010058e7a10aa66c92236032be6cdfafdae7a308",
+    "baselines.py": "5e44e22cf19ac284f57179b8ea64d836b755e5e3de19aac80f4f38e91ba0a04d",
+    "dados.py": "d28065c29278a9ef2fcdbfb15af3537e37ec75a7f22d2f062a3e3c750ab4a188"
+  },
+  "atributos": [
+    "produto_solicitado",
+    "dia_vencimento",
+    "forma_envio_solicitacao",
+    "tipo_endereco",
+    "qtde_dependentes",
+    "possui_telefone_residencial",
+    "tipo_residencia",
+    "meses_na_residencia",
+    "possui_email",
+    "renda_mensal_regular",
+    "renda_extra",
+    "possui_cartao_visa",
+    "possui_cartao_mastercard",
+    "possui_cartao_diners",
+    "possui_cartao_amex",
+    "possui_outros_cartoes",
+    "qtde_contas_bancarias",
+    "valor_patrimonio_pessoal",
+    "possui_carro",
+    "vinculo_formal_com_empresa",
+    "possui_telefone_trabalho",
+    "meses_no_trabalho",
+    "profissao",
+    "ocupacao",
+    "estado_onde_reside"
+  ],
+  "experimentos": {
+    "C1-E003": {
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.559,
+          "tempo_segundos": 0.23033361900002092,
+          "prevalência_validação": 0.5,
+          "acurácia_original": 0.55625,
+          "delta_acurácia": 0.00275000000000003
+        },
+        {
+          "fold": 2,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.55675,
+          "tempo_segundos": 0.23828976200002217,
+          "prevalência_validação": 0.5,
+          "acurácia_original": 0.55825,
+          "delta_acurácia": -0.0015000000000000568
+        },
+        {
+          "fold": 3,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.565,
+          "tempo_segundos": 0.2120545889999903,
+          "prevalência_validação": 0.5,
+          "acurácia_original": 0.564,
+          "delta_acurácia": 0.0010000000000000009
+        },
+        {
+          "fold": 4,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.55675,
+          "tempo_segundos": 0.2550861300001088,
+          "prevalência_validação": 0.5,
+          "acurácia_original": 0.5575,
+          "delta_acurácia": -0.0007500000000000284
+        },
+        {
+          "fold": 5,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.5615,
+          "tempo_segundos": 0.1995714390000103,
+          "prevalência_validação": 0.5,
+          "acurácia_original": 0.568,
+          "delta_acurácia": -0.00649999999999995
+        }
+      ],
+      "média": 0.5598,
+      "dp_amostral": 0.003506244429585584,
+      "oof": 0.5598,
+      "tempo_segundos": 1.1353355390001525,
+      "acurácia_original_oof": 0.5608,
+      "delta_acurácia_oof": -0.0010000000000000009,
+      "erros_corrigidos": 1157,
+      "novos_erros": 1177
+    }
+  }
+}

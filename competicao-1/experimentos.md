@@ -30,3 +30,15 @@ Sessão [S004](../registros/sessoes/2026-12-11-S004.md). Execução local em CPU
 - **Interpretação.** Ganho de 0,0608 OOF sobre C1-E001, com ganho em todos os folds. Manter como comparador para as próximas ablações.
 - **Tempo de ajuste + inferência.** 1.146 s.
 - **Artefato.** [Previsões OOF](results/baselines/C1-E002-oof.csv)
+
+## S006 · Ablação de UF · 11/12/2026
+
+### C1-E003 · Regressão logística com UF de residência
+
+- **Hipótese.** A UF residencial melhora a previsão com a configuração de C1-E002.
+- **Protocolo.** C1-E002 com uma categoria adicional, `estado_onde_reside`, no mesmo pipeline, com one-hot ajustado dentro dos folds. Regressão logística com `C=1`, solver `lbfgs` e `max_iter=1000`. Mesmas partições congeladas de C1-E002 e mesma semente 20261211.
+- **Comando.** `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B scripts/s006.py 1`.
+- **Resultado.** Accuracy por fold 0,55900 · 0,55675 · 0,56500 · 0,55675 · 0,56150. Média e OOF 0,55980. DP amostral 0,003506. A diferença OOF para C1-E002 foi −0,00100.
+- **Interpretação.** Duas melhoras e três perdas por fold. Mantida a referência sem UF. Limitar a leitura da tabela de erros a uma comparação descritiva na amostra estudada.
+- **Orçamento e versões.** 1,135 s de ajuste mais inferência nos cinco folds em CPU. Python 3.12.3, NumPy 2.4.4, SciPy 1.17.1 e scikit-learn 1.8.0. Hashes do código, treino e folds estão nas métricas.
+- **Artefatos.** [S006](../registros/sessoes/2026-12-11-S006.md) · [Relatório](ablacao-uf-s006.md) · [Métricas](results/s006/metricas.json) · [OOF](results/s006/C1-E003-oof.csv) · [Log](../registros/logs/2026-12-11-S006/credito.log)

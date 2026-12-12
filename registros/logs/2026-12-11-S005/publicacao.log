@@ -1,0 +1,11 @@
+S005 | 11/12/2026 21:45:54 UTC−03:00
+Origem: https://github.com/carloshl-poli/intro-ml.git
+HEAD inicial e HEAD remoto conferidos antes da publicação: 6a1b301327527338baaf3fe6be4e2be84dcb2285
+Primeiro git commit: código 128, a sandbox recusou a criação de .git/index.lock.
+Commit e push repetidos com autorização da sandbox, após conferir o índice, a origem e a igualdade do HEAD remoto.
+git commit -m "Documenta ambiente reproduzível e transição operacional S005"
+git push origin HEAD:refs/heads/main
+git ls-remote --exit-code origin refs/heads/main
+Commit verificado em origin/main: 1ed006da304432f4c5aa3cad53dc3b1012e90dfd
+Arquivos publicados: AGENTS.md, README.md, competicao-1/experimentos.md, competicao-2/experimentos.md, registros/decisoes.md, registros/diario.md, registros/sessoes/2026-12-11-S005.md e requirements.lock.
+Git final: main alinhada a origin/main. Apenas os logs locais de S005 ficaram fora do índice.

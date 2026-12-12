@@ -1,0 +1,63 @@
+{
+  "malha": {
+    "crs": 4674,
+    "feições": 705,
+    "bairros_distintos": 660
+  },
+  "rótulos": 69,
+  "rótulos_validados": 64,
+  "bairros_validados_distintos": 61,
+  "status": {
+    "recife_documental_malha": 63,
+    "pendente": 2,
+    "candidato_logradouro": 1,
+    "candidato_município": 1,
+    "recife_nome_na_malha": 1,
+    "candidato_homônimo": 1
+  },
+  "cobertura_geográfica": {
+    "treino": {
+      "total": 4683,
+      "com_chave": 4655
+    },
+    "teste": {
+      "total": 2000,
+      "com_chave": 1993
+    }
+  },
+  "indicadores_brutos": 111,
+  "indicadores_derivados": 30,
+  "checagem_de_fontes": {
+    "renda": {
+      "bairros_solicitados": 63,
+      "linhas_recebidas": 63
+    },
+    "domicílios": {
+      "bairros_solicitados": 63,
+      "linhas_recebidas": 63
+    },
+    "moradores": {
+      "bairros_solicitados": 63,
+      "linhas_recebidas": 63
+    },
+    "faces": {
+      "bairros_solicitados": 63,
+      "linhas_recebidas": 63
+    }
+  },
+  "origens_sha256": {
+    "PE_bairros_CD2022.gpkg": "243b7265790391212ff0b0d84b0831a72ec0ab04cc4849aa60dbbdd246c35994",
+    "dicionario-renda.xlsx": "fea6e2b2439eeb167c6fa9c136ed7cb13ebcb06f4c875d634e3e2578c668a48d",
+    "dicionarios-entorno.zip": "eda4e2c9968e753fa2c158380ae537c284ccbddde5b74a6d5fec0b3c2250d1b4",
+    "entorno-domicilios.zip": "056f1c2aa1d84880b6efff0af1007d7c91ff50dc2f9f0f51366dd419f53393ff",
+    "entorno-faces.zip": "abfb9b9e5ba0b0e51f0df4b571b9cd5cd23851fdbfae324dcb81bf83c11a200a",
+    "entorno-moradores.zip": "979453ae120409f10933859b3b8d31275cca47c837826da327221e7c2d1637b9",
+    "renda.zip": "db2fda144b62d9badf21ac54fdf43dbba09e029fd21f27393df7c5f4ea7ac333"
+  },
+  "s006_sha256": "a6baf93fec537f3441381aebf82832ea229a6e8d182320ad1e0dce01354a6b98",
+  "dados_sha256": {
+    "conjunto_de_treinamento.csv": "4b3445829ab751c6f2354cfda45aec8b39543d6c388935fa81b818f780e8c57b",
+    "conjunto_de_teste.csv": "67c836d227a97882c036fcf35045ff8d3f4fb420fefd6e70671a67641f20c3d9"
+  },
+  "partições_s004_sha256": "7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2"
+}

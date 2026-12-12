@@ -1,0 +1,156 @@
+{
+  "ambiente": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "treino_sha256": "4b3445829ab751c6f2354cfda45aec8b39543d6c388935fa81b818f780e8c57b",
+  "partições_originais_sha256": "7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2",
+  "código_sha256": {
+    "s006.py": "0bf77c328c43999b20477c92010058e7a10aa66c92236032be6cdfafdae7a308",
+    "baselines.py": "5e44e22cf19ac284f57179b8ea64d836b755e5e3de19aac80f4f38e91ba0a04d",
+    "dados.py": "d28065c29278a9ef2fcdbfb15af3537e37ec75a7f22d2f062a3e3c750ab4a188"
+  },
+  "atributos": [
+    "tipo",
+    "bairro",
+    "tipo_vendedor",
+    "quartos",
+    "suites",
+    "vagas",
+    "area_util",
+    "area_extra",
+    "churrasqueira",
+    "estacionamento",
+    "piscina",
+    "playground",
+    "quadra",
+    "s_festas",
+    "s_jogos",
+    "s_ginastica",
+    "sauna",
+    "vista_mar"
+  ],
+  "partições_sha256": "f378c3c4908f2064fc8ec24e28144e3ca35c2a91fde393a6ada0a10817a28d93",
+  "experimentos": {
+    "C2-E003": {
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3084,
+          "n_validação": 1599,
+          "métrica": 0.9916427646282605,
+          "tempo_segundos": 0.001246372999958112,
+          "menor_preço_real": 154000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.0006351413336313294,
+          "n_bairros_validação": 1
+        },
+        {
+          "fold": 2,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 0.9891793492217684,
+          "tempo_segundos": 0.0006972590001623757,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.0013253284829140136,
+          "n_bairros_validação": 16
+        },
+        {
+          "fold": 3,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 0.9874993433658328,
+          "tempo_segundos": 0.0006082739998873876,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.0013300214221852729,
+          "n_bairros_validação": 16
+        },
+        {
+          "fold": 4,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 0.9875950608794622,
+          "tempo_segundos": 0.0006029270000453835,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.001329782403554071,
+          "n_bairros_validação": 16
+        },
+        {
+          "fold": 5,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 17.261446538405465,
+          "tempo_segundos": 0.000663232000079006,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9993150982333805,
+          "n_bairros_validação": 17
+        }
+      ],
+      "média": 4.243472611300158,
+      "dp_amostral": 7.27726885065656,
+      "oof": 7.062091317622594,
+      "tempo_segundos": 0.0038180650001322647,
+      "rmspe_oof_sem_caso_750_apenas_diagnóstico": 0.9229111867043994
+    },
+    "C2-E004": {
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3084,
+          "n_validação": 1599,
+          "métrica": 0.35996321690220623,
+          "tempo_segundos": 0.03029721799998697,
+          "menor_preço_real": 154000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.04749322921205866,
+          "n_bairros_validação": 1
+        },
+        {
+          "fold": 2,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 0.31282431443872566,
+          "tempo_segundos": 0.029933406999816725,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.04952265271768053,
+          "n_bairros_validação": 16
+        },
+        {
+          "fold": 3,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 0.42595695296405256,
+          "tempo_segundos": 0.032450342999936765,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.5905907573131773,
+          "n_bairros_validação": 16
+        },
+        {
+          "fold": 4,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 0.36179433744447437,
+          "tempo_segundos": 0.032094217000121716,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.07899273929225455,
+          "n_bairros_validação": 16
+        },
+        {
+          "fold": 5,
+          "n_treino": 3912,
+          "n_validação": 771,
+          "métrica": 11.768498544661878,
+          "tempo_segundos": 0.03264962499997637,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.997197711293322,
+          "n_bairros_validação": 17
+        }
+      ],
+      "média": 2.645807473282267,
+      "dp_amostral": 5.099898016258247,
+      "oof": 4.7868302959397475,
+      "tempo_segundos": 0.15742480999983854,
+      "rmspe_oof_sem_caso_750_apenas_diagnóstico": 0.41917928460484755
+    }
+  }
+}

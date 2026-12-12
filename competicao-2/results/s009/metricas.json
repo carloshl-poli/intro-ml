@@ -1,0 +1,152 @@
+{
+  "ambiente": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "treino_sha256": "4b3445829ab751c6f2354cfda45aec8b39543d6c388935fa81b818f780e8c57b",
+  "crosswalk_sha256": "f7f09c8fba34a16474bfedf5c9350a12e74187d6037638396f19722aac41d7ff",
+  "oof_entrada_sha256": {
+    "C2-E002": "4a4b505f1010d9b7456868f222c670211b1a1e2093948810110423abe5e20681",
+    "C2-E005": "ccb6789fa820323b828e27d94676cb3b1f2051b892818fc3b57e2a0926985143",
+    "C2-E008": "fcd811f8a9049d52f9cb1582ce1731e856ab95f4d07329404fe12424997b99d5",
+    "C2-E011": "c7b3b8fbaca1e77d586742ab76290aca73cc4af56680641e2bc047920833ec64"
+  },
+  "código_sha256": {
+    "retorno_baseline_s009.py": "1c8aded3d97dde49e5e74235a7b1f46bccc736cb13fea2bc7b70ac70666a9fc4",
+    "baselines.py": "5e44e22cf19ac284f57179b8ea64d836b755e5e3de19aac80f4f38e91ba0a04d",
+    "dados.py": "d28065c29278a9ef2fcdbfb15af3537e37ec75a7f22d2f062a3e3c750ab4a188",
+    "s006.py": "0bf77c328c43999b20477c92010058e7a10aa66c92236032be6cdfafdae7a308"
+  },
+  "experimentos": {
+    "C2-E012": {
+      "painel": "principais",
+      "baseline": "C2-E002",
+      "enriquecido": "C2-E005",
+      "partições_sha256": "7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2",
+      "folds": [
+        {
+          "fold": 1,
+          "n_validação": 868,
+          "n_sem_chave": 6,
+          "rmspe_referência": 0.300837365721123,
+          "rmspe_enriquecida": 0.301035339561164,
+          "rmspe_recombinada": 0.3010519459010631
+        },
+        {
+          "fold": 2,
+          "n_validação": 893,
+          "n_sem_chave": 1,
+          "rmspe_referência": 0.4438863104960475,
+          "rmspe_enriquecida": 0.4416104144257269,
+          "rmspe_recombinada": 0.44161105726484534
+        },
+        {
+          "fold": 3,
+          "n_validação": 1004,
+          "n_sem_chave": 7,
+          "rmspe_referência": 8.006531376451674,
+          "rmspe_enriquecida": 7.872678691067589,
+          "rmspe_recombinada": 7.872677240783284
+        },
+        {
+          "fold": 4,
+          "n_validação": 975,
+          "n_sem_chave": 9,
+          "rmspe_referência": 0.4797501380005808,
+          "rmspe_enriquecida": 0.47347863547888935,
+          "rmspe_recombinada": 0.47318118840891454
+        },
+        {
+          "fold": 5,
+          "n_validação": 943,
+          "n_sem_chave": 5,
+          "rmspe_referência": 0.3425180695357786,
+          "rmspe_enriquecida": 0.3391224858418761,
+          "rmspe_recombinada": 0.33914734644764727
+        }
+      ],
+      "oof": {
+        "rmspe_referência": 3.7241674702443786,
+        "rmspe_enriquecida": 3.662193954257551,
+        "rmspe_recombinada": 3.6621860131223434
+      },
+      "sem_chave": {
+        "n": 28,
+        "rmspe_referência": 0.3778794388187203,
+        "rmspe_enriquecida": 0.39053909043449353,
+        "rmspe_recombinada": 0.3778794388187203
+      },
+      "sem_750_apenas_diagnóstico": {
+        "rmspe_referência": 0.4175536262214322,
+        "rmspe_enriquecida": 0.4141476288875912,
+        "rmspe_recombinada": 0.4140773867270573
+      }
+    },
+    "C2-E013": {
+      "painel": "auxiliares",
+      "baseline": "C2-E008",
+      "enriquecido": "C2-E011",
+      "partições_sha256": "425486a5b641308e08cbce52ede541c6389073885d70399f2c0fe0b6a0756117",
+      "folds": [
+        {
+          "fold": 1,
+          "n_validação": 1650,
+          "n_sem_chave": 0,
+          "rmspe_referência": 0.35886323323777525,
+          "rmspe_enriquecida": 0.3470885047239151,
+          "rmspe_recombinada": 0.3470885047239151
+        },
+        {
+          "fold": 2,
+          "n_validação": 759,
+          "n_sem_chave": 5,
+          "rmspe_referência": 11.649507084483073,
+          "rmspe_enriquecida": 10.210213085140593,
+          "rmspe_recombinada": 10.210212244933654
+        },
+        {
+          "fold": 3,
+          "n_validação": 758,
+          "n_sem_chave": 0,
+          "rmspe_referência": 0.4671364851463493,
+          "rmspe_enriquecida": 0.44952182733769536,
+          "rmspe_recombinada": 0.44952182733769536
+        },
+        {
+          "fold": 4,
+          "n_validação": 758,
+          "n_sem_chave": 14,
+          "rmspe_referência": 0.3479411673722086,
+          "rmspe_enriquecida": 0.3423957501673385,
+          "rmspe_recombinada": 0.3343783953043955
+        },
+        {
+          "fold": 5,
+          "n_validação": 758,
+          "n_sem_chave": 9,
+          "rmspe_referência": 0.40533066033215076,
+          "rmspe_enriquecida": 0.39788062817337777,
+          "rmspe_recombinada": 0.39777663160899535
+        }
+      ],
+      "oof": {
+        "rmspe_referência": 4.703437850782732,
+        "rmspe_enriquecida": 4.125031319523287,
+        "rmspe_recombinada": 4.124922903440642
+      },
+      "sem_chave": {
+        "n": 28,
+        "rmspe_referência": 0.4632245880359477,
+        "rmspe_enriquecida": 0.6034650403625956,
+        "rmspe_recombinada": 0.4632245880359477
+      },
+      "sem_750_apenas_diagnóstico": {
+        "rmspe_referência": 0.4086585222773856,
+        "rmspe_enriquecida": 0.390102869597668,
+        "rmspe_recombinada": 0.38895453476477654
+      }
+    }
+  }
+}

@@ -45,3 +45,27 @@ Os arquivos oficiais somam cerca de **0,68 MB descompactados**. A expectativa é
 ## Resultados da primeira etapa
 
 [Relatório de EDA](eda.md) · [Diagnóstico geográfico](diagnostico-geografico.md) · [Validação e baselines](baselines.md) · [Histórico de experimentos](experimentos.md) · [Reprodução](../README.md#reprodução-da-primeira-etapa)
+
+## Sessão S006
+
+[Auditoria de preço e validação por bairro](sensibilidade-s006.md) · [Correspondência geográfica](correspondencia-bairros-s006.md)
+
+## Sessão S007
+
+[Validação dos códigos do Censo 2022, cobertura por indicador e recomendação de atributos](auditoria-censo-s007.md)
+
+## Sessão S008
+
+[Piloto de renda e infraestrutura com ablações pareadas](piloto-censo-s008.md)
+
+## Sessão S009
+
+[Retorno à baseline em anúncios sem chave e pendências documentais](retorno-baseline-s009.md)
+
+## Sessão S010
+
+[Boosting com atributos originais e comparação pareada com o Ridge](boosting-s010.md)
+
+## Sessão S011
+
+[Ablação do texto `diferenciais` com Ridge nos folds arquivados](texto-s011.md)

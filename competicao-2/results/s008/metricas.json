@@ -1,0 +1,744 @@
+{
+  "ambiente": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "treino_sha256": "4b3445829ab751c6f2354cfda45aec8b39543d6c388935fa81b818f780e8c57b",
+  "crosswalk_sha256": "f7f09c8fba34a16474bfedf5c9350a12e74187d6037638396f19722aac41d7ff",
+  "fontes_sha256": {
+    "PE_bairros_CD2022.gpkg": "243b7265790391212ff0b0d84b0831a72ec0ab04cc4849aa60dbbdd246c35994",
+    "dicionario-renda.xlsx": "fea6e2b2439eeb167c6fa9c136ed7cb13ebcb06f4c875d634e3e2578c668a48d",
+    "dicionarios-entorno.zip": "eda4e2c9968e753fa2c158380ae537c284ccbddde5b74a6d5fec0b3c2250d1b4",
+    "entorno-domicilios.zip": "056f1c2aa1d84880b6efff0af1007d7c91ff50dc2f9f0f51366dd419f53393ff",
+    "entorno-faces.zip": "abfb9b9e5ba0b0e51f0df4b571b9cd5cd23851fdbfae324dcb81bf83c11a200a",
+    "entorno-moradores.zip": "979453ae120409f10933859b3b8d31275cca47c837826da327221e7c2d1637b9",
+    "renda.zip": "db2fda144b62d9badf21ac54fdf43dbba09e029fd21f27393df7c5f4ea7ac333"
+  },
+  "código_sha256": {
+    "piloto_censo_s008.py": "de7431844e8550943b49e27a319fa7f66d213dcf07e1860f11ddff5c0d6f6d7e",
+    "auditoria_censo_s007.py": "b4d9150ffa7e51e8ca5b0307b58fff4ff950243ada45dd0793f5565883b1c831",
+    "baselines.py": "5e44e22cf19ac284f57179b8ea64d836b755e5e3de19aac80f4f38e91ba0a04d",
+    "dados.py": "d28065c29278a9ef2fcdbfb15af3537e37ec75a7f22d2f062a3e3c750ab4a188",
+    "s006.py": "0bf77c328c43999b20477c92010058e7a10aa66c92236032be6cdfafdae7a308"
+  },
+  "partições_principais_sha256": "7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2",
+  "partições_auxiliares_sha256": "425486a5b641308e08cbce52ede541c6389073885d70399f2c0fe0b6a0756117",
+  "partições_s006_sha256": "f378c3c4908f2064fc8ec24e28144e3ca35c2a91fde393a6ada0a10817a28d93",
+  "códigos_IBGE_em_múltiplos_folds_s006": 3,
+  "n_grupos_auxiliares": 63,
+  "referência_principal": 3.7241674702443786,
+  "cobertura": {
+    "treino_total": 4683,
+    "treino_com_chave": 4655,
+    "teste_total": 2000,
+    "teste_com_chave": 1993
+  },
+  "principais": {
+    "C2-E005": {
+      "variante": "renda",
+      "atributos": [
+        "tipo",
+        "bairro",
+        "tipo_vendedor",
+        "quartos",
+        "suites",
+        "vagas",
+        "area_util",
+        "area_extra",
+        "churrasqueira",
+        "estacionamento",
+        "piscina",
+        "playground",
+        "quadra",
+        "s_festas",
+        "s_jogos",
+        "s_ginastica",
+        "sauna",
+        "vista_mar",
+        "V06006"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3815,
+          "n_validação": 868,
+          "métrica": 0.301035339561164,
+          "tempo_segundos": 0.03262000199993054,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.05085804722437466
+        },
+        {
+          "fold": 2,
+          "n_treino": 3790,
+          "n_validação": 893,
+          "métrica": 0.4416104144257269,
+          "tempo_segundos": 0.0298022619999756,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.2971305586579742
+        },
+        {
+          "fold": 3,
+          "n_treino": 3679,
+          "n_validação": 1004,
+          "métrica": 7.872678691067589,
+          "tempo_segundos": 0.030434280000008584,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9964129805334422
+        },
+        {
+          "fold": 4,
+          "n_treino": 3708,
+          "n_validação": 975,
+          "métrica": 0.47347863547888935,
+          "tempo_segundos": 0.03065163599967491,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.3791907461639449
+        },
+        {
+          "fold": 5,
+          "n_treino": 3740,
+          "n_validação": 943,
+          "métrica": 0.3391224858418761,
+          "tempo_segundos": 0.030113906000224233,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.08348318878966768
+        }
+      ],
+      "média": 1.8855851132750492,
+      "dp_amostral": 3.3476387868249686,
+      "oof": 3.662193954257551,
+      "tempo_segundos": 0.15362208599981386,
+      "delta_oof": -0.06197351598682754,
+      "rmspe_sem_750_apenas_diagnóstico": 0.4141476288875912,
+      "delta_sem_750_apenas_diagnóstico": -0.0034059973338410043,
+      "previsão_preço_750": 187504.1816422908,
+      "contribuição_quadrática_preço_750": 62003.776641567536,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 3.673066676074085,
+          "rmspe_referência": 3.7352362100380163
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.39053909043449353,
+          "rmspe_referência": 0.3778794388187203
+        }
+      },
+      "delta_por_fold": [
+        0.00019797384004099916,
+        -0.002275896070320582,
+        -0.13385268538408468,
+        -0.006271502521691452,
+        -0.0033955836939025263
+      ]
+    },
+    "C2-E006": {
+      "variante": "infraestrutura",
+      "atributos": [
+        "tipo",
+        "bairro",
+        "tipo_vendedor",
+        "quartos",
+        "suites",
+        "vagas",
+        "area_util",
+        "area_extra",
+        "churrasqueira",
+        "estacionamento",
+        "piscina",
+        "playground",
+        "quadra",
+        "s_festas",
+        "s_jogos",
+        "s_ginastica",
+        "sauna",
+        "vista_mar",
+        "prop_calcada",
+        "prop_arborizacao",
+        "prop_ponto_onibus_ou_van"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3815,
+          "n_validação": 868,
+          "métrica": 0.30112405924960645,
+          "tempo_segundos": 0.03249496300031751,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.050792586409890796
+        },
+        {
+          "fold": 2,
+          "n_treino": 3790,
+          "n_validação": 893,
+          "métrica": 0.4419962863380093,
+          "tempo_segundos": 0.03158765099942684,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.29824237277506066
+        },
+        {
+          "fold": 3,
+          "n_treino": 3679,
+          "n_validação": 1004,
+          "métrica": 7.892458202683812,
+          "tempo_segundos": 0.039382541999657406,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9964064427255301
+        },
+        {
+          "fold": 4,
+          "n_treino": 3708,
+          "n_validação": 975,
+          "métrica": 0.47684867715283746,
+          "tempo_segundos": 0.03806768599952193,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.37626224175641987
+        },
+        {
+          "fold": 5,
+          "n_treino": 3740,
+          "n_validação": 943,
+          "métrica": 0.3362620054529171,
+          "tempo_segundos": 0.034991491999790014,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.0753006359002523
+        }
+      ],
+      "média": 1.8897378461754368,
+      "dp_amostral": 3.3564059668856094,
+      "oof": 3.6713581336058563,
+      "tempo_segundos": 0.1765243339987137,
+      "delta_oof": -0.052809336638522275,
+      "rmspe_sem_750_apenas_diagnóstico": 0.4149677125485127,
+      "delta_sem_750_apenas_diagnóstico": -0.002585913672919493,
+      "previsão_preço_750": 187972.77322302465,
+      "contribuição_quadrática_preço_750": 62315.31877923576,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 3.682263532682058,
+          "rmspe_referência": 3.7352362100380163
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.38286851359244445,
+          "rmspe_referência": 0.3778794388187203
+        }
+      },
+      "delta_por_fold": [
+        0.0002866935284834282,
+        -0.0018900241580381838,
+        -0.11407317376786175,
+        -0.0029014608477433423,
+        -0.006256064082861501
+      ]
+    },
+    "C2-E007": {
+      "variante": "renda_e_infraestrutura",
+      "atributos": [
+        "tipo",
+        "bairro",
+        "tipo_vendedor",
+        "quartos",
+        "suites",
+        "vagas",
+        "area_util",
+        "area_extra",
+        "churrasqueira",
+        "estacionamento",
+        "piscina",
+        "playground",
+        "quadra",
+        "s_festas",
+        "s_jogos",
+        "s_ginastica",
+        "sauna",
+        "vista_mar",
+        "V06006",
+        "prop_calcada",
+        "prop_arborizacao",
+        "prop_ponto_onibus_ou_van"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3815,
+          "n_validação": 868,
+          "métrica": 0.3008619449667596,
+          "tempo_segundos": 0.034569196999655105,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.05017693408359043
+        },
+        {
+          "fold": 2,
+          "n_treino": 3790,
+          "n_validação": 893,
+          "métrica": 0.44120816023090054,
+          "tempo_segundos": 0.034173674000157916,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.29629218742097096
+        },
+        {
+          "fold": 3,
+          "n_treino": 3679,
+          "n_validação": 1004,
+          "métrica": 7.88220335295495,
+          "tempo_segundos": 0.034294983000108914,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.996410850505005
+        },
+        {
+          "fold": 4,
+          "n_treino": 3708,
+          "n_validação": 975,
+          "métrica": 0.47673707526437764,
+          "tempo_segundos": 0.03866431000005832,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.37897000470664993
+        },
+        {
+          "fold": 5,
+          "n_treino": 3740,
+          "n_validação": 943,
+          "métrica": 0.3384586906017348,
+          "tempo_segundos": 0.03570275399943057,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.08108071433616189
+        }
+      ],
+      "média": 1.8878938448037446,
+      "dp_amostral": 3.351694680525582,
+      "oof": 3.6666474169118786,
+      "tempo_segundos": 0.17740491799941083,
+      "delta_oof": -0.05752005333249999,
+      "rmspe_sem_750_apenas_diagnóstico": 0.41488451769704626,
+      "delta_sem_750_apenas_diagnóstico": -0.0026691085243859547,
+      "previsão_preço_750": 187729.9240006083,
+      "contribuição_quadrática_preço_750": 62153.763518708016,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 3.6775351328164145,
+          "rmspe_referência": 3.7352362100380163
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.3882331687859108,
+          "rmspe_referência": 0.3778794388187203
+        }
+      },
+      "delta_por_fold": [
+        2.4579245636591196e-05,
+        -0.00267815026514695,
+        -0.1243280234967239,
+        -0.0030130627362031648,
+        -0.004059378934043845
+      ]
+    }
+  },
+  "auxiliares": {
+    "C2-E008": {
+      "variante": "original",
+      "atributos": [
+        "tipo",
+        "bairro",
+        "tipo_vendedor",
+        "quartos",
+        "suites",
+        "vagas",
+        "area_util",
+        "area_extra",
+        "churrasqueira",
+        "estacionamento",
+        "piscina",
+        "playground",
+        "quadra",
+        "s_festas",
+        "s_jogos",
+        "s_ginastica",
+        "sauna",
+        "vista_mar"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3033,
+          "n_validação": 1650,
+          "métrica": 0.35886323323777525,
+          "tempo_segundos": 0.0278295079997406,
+          "menor_preço_real": 154000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.04958232793192166
+        },
+        {
+          "fold": 2,
+          "n_treino": 3924,
+          "n_validação": 759,
+          "métrica": 11.649507084483073,
+          "tempo_segundos": 0.030135085000438266,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.998177725509647
+        },
+        {
+          "fold": 3,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.4671364851463493,
+          "tempo_segundos": 0.02887156100041466,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.6203944708892569
+        },
+        {
+          "fold": 4,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.3479411673722086,
+          "tempo_segundos": 0.029895815000600123,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.08863080467522848
+        },
+        {
+          "fold": 5,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.40533066033215076,
+          "tempo_segundos": 0.028227161999893724,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.3856463963413544
+        }
+      ],
+      "média": 2.6457557261143116,
+      "dp_amostral": 5.033469325827126,
+      "oof": 4.703437850782732,
+      "tempo_segundos": 0.14495913100108737,
+      "delta_oof": 0.0,
+      "rmspe_sem_750_apenas_diagnóstico": 0.4086585222773856,
+      "delta_sem_750_apenas_diagnóstico": 0.0,
+      "previsão_preço_750": 241238.1260976541,
+      "contribuição_quadrática_preço_750": 102816.95785593097,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 4.7174255224240245,
+          "rmspe_referência": 4.7174255224240245
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.4632245880359477,
+          "rmspe_referência": 0.4632245880359477
+        }
+      },
+      "delta_por_fold": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "C2-E009": {
+      "variante": "renda",
+      "atributos": [
+        "tipo",
+        "bairro",
+        "tipo_vendedor",
+        "quartos",
+        "suites",
+        "vagas",
+        "area_util",
+        "area_extra",
+        "churrasqueira",
+        "estacionamento",
+        "piscina",
+        "playground",
+        "quadra",
+        "s_festas",
+        "s_jogos",
+        "s_ginastica",
+        "sauna",
+        "vista_mar",
+        "V06006"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3033,
+          "n_validação": 1650,
+          "métrica": 0.3464618117128122,
+          "tempo_segundos": 0.028882683999654546,
+          "menor_preço_real": 154000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.0745951127476714
+        },
+        {
+          "fold": 2,
+          "n_treino": 3924,
+          "n_validação": 759,
+          "métrica": 10.461815210221776,
+          "tempo_segundos": 0.02998767500048416,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9981001064389102
+        },
+        {
+          "fold": 3,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.46223297979341416,
+          "tempo_segundos": 0.030666077999740082,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.6629283987540816
+        },
+        {
+          "fold": 4,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.3397369280881195,
+          "tempo_segundos": 0.05489254799977061,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.13169332786745724
+        },
+        {
+          "fold": 5,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.4102515911211956,
+          "tempo_segundos": 0.0480173960004322,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.46404521376625063
+        }
+      ],
+      "média": 2.4040997041874634,
+      "dp_amostral": 4.504678768163295,
+      "oof": 4.226334864695157,
+      "tempo_segundos": 0.1924463810000816,
+      "delta_oof": -0.4771029860875755,
+      "rmspe_sem_750_apenas_diagnóstico": 0.39564769462182925,
+      "delta_sem_750_apenas_diagnóstico": -0.013010827655556334,
+      "previsão_preço_750": 216711.45609680598,
+      "contribuição_quadrática_preço_750": 82914.40092347137,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 4.238790496323483,
+          "rmspe_referência": 4.7174255224240245
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.5768522853582683,
+          "rmspe_referência": 0.4632245880359477
+        }
+      },
+      "delta_por_fold": [
+        -0.012401421524963041,
+        -1.1876918742612972,
+        -0.004903505352935156,
+        -0.008204239284089088,
+        0.0049209307890448195
+      ]
+    },
+    "C2-E010": {
+      "variante": "infraestrutura",
+      "atributos": [
+        "tipo",
+        "bairro",
+        "tipo_vendedor",
+        "quartos",
+        "suites",
+        "vagas",
+        "area_util",
+        "area_extra",
+        "churrasqueira",
+        "estacionamento",
+        "piscina",
+        "playground",
+        "quadra",
+        "s_festas",
+        "s_jogos",
+        "s_ginastica",
+        "sauna",
+        "vista_mar",
+        "prop_calcada",
+        "prop_arborizacao",
+        "prop_ponto_onibus_ou_van"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3033,
+          "n_validação": 1650,
+          "métrica": 0.3476795473071976,
+          "tempo_segundos": 0.050461988000279234,
+          "menor_preço_real": 154000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.06273750700221949
+        },
+        {
+          "fold": 2,
+          "n_treino": 3924,
+          "n_validação": 759,
+          "métrica": 10.484029593076206,
+          "tempo_segundos": 0.04006232099982299,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9981202553298336
+        },
+        {
+          "fold": 3,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.4705835967097064,
+          "tempo_segundos": 0.036031880999871646,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.6344643778984855
+        },
+        {
+          "fold": 4,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.33264461820887825,
+          "tempo_segundos": 0.037229161000141175,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.07845582036726083
+        },
+        {
+          "fold": 5,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.41463249777872535,
+          "tempo_segundos": 0.03896111599988217,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.45285940212666737
+        }
+      ],
+      "média": 2.409913970616143,
+      "dp_amostral": 4.513904970172414,
+      "oof": 4.235409273756917,
+      "tempo_segundos": 0.2027464669999972,
+      "delta_oof": -0.468028577025815,
+      "rmspe_sem_750_apenas_diagnóstico": 0.3971062757235253,
+      "delta_sem_750_apenas_diagnóstico": -0.01155224655386028,
+      "previsão_preço_750": 217172.20824094355,
+      "contribuição_quadrática_preço_750": 83268.57283535347,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 4.247913362796697,
+          "rmspe_referência": 4.7174255224240245
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.5509263790395478,
+          "rmspe_referência": 0.4632245880359477
+        }
+      },
+      "delta_por_fold": [
+        -0.01118368593057767,
+        -1.1654774914068664,
+        0.003447111563357086,
+        -0.015296549163330342,
+        0.00930183744657459
+      ]
+    },
+    "C2-E011": {
+      "variante": "renda_e_infraestrutura",
+      "atributos": [
+        "tipo",
+        "bairro",
+        "tipo_vendedor",
+        "quartos",
+        "suites",
+        "vagas",
+        "area_util",
+        "area_extra",
+        "churrasqueira",
+        "estacionamento",
+        "piscina",
+        "playground",
+        "quadra",
+        "s_festas",
+        "s_jogos",
+        "s_ginastica",
+        "sauna",
+        "vista_mar",
+        "V06006",
+        "prop_calcada",
+        "prop_arborizacao",
+        "prop_ponto_onibus_ou_van"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3033,
+          "n_validação": 1650,
+          "métrica": 0.3470885047239151,
+          "tempo_segundos": 0.034005621000687825,
+          "menor_preço_real": 154000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.07594207300676543
+        },
+        {
+          "fold": 2,
+          "n_treino": 3924,
+          "n_validação": 759,
+          "métrica": 10.210213085140593,
+          "tempo_segundos": 0.04045814100027201,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.998082763556034
+        },
+        {
+          "fold": 3,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.44952182733769536,
+          "tempo_segundos": 0.03771390400015662,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.6563613752242188
+        },
+        {
+          "fold": 4,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.3423957501673385,
+          "tempo_segundos": 0.041530063999744016,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.12796101610284466
+        },
+        {
+          "fold": 5,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.39788062817337777,
+          "tempo_segundos": 0.03975200200056861,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.4451887824633955
+        }
+      ],
+      "média": 2.349419959108584,
+      "dp_amostral": 4.3945325311704115,
+      "oof": 4.125031319523287,
+      "tempo_segundos": 0.19345973200142907,
+      "delta_oof": -0.5784065312594455,
+      "rmspe_sem_750_apenas_diagnóstico": 0.390102869597668,
+      "delta_sem_750_apenas_diagnóstico": -0.018555652679717594,
+      "previsão_preço_750": 211515.84545816176,
+      "contribuição_quadrática_preço_750": 78972.87397634439,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 4.137154102610262,
+          "rmspe_referência": 4.7174255224240245
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.6034650403625956,
+          "rmspe_referência": 0.4632245880359477
+        }
+      },
+      "delta_por_fold": [
+        -0.011774728513860133,
+        -1.43929399934248,
+        -0.017614657808653955,
+        -0.005545417204870118,
+        -0.00745003215877299
+      ]
+    }
+  }
+}

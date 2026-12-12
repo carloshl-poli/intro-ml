@@ -1,0 +1,12 @@
+Cópia temporária verificada: 2 métricas, 4 OOF, 2 partições.
+Trabalho 1: partições SHA-256 c5bab0deb746e81c9429cd5628e2c8a62d0d4c60697ec7526467ba87cae08a3c.
+C1-E001: OOF 0.5; 5 folds; delta máximo das 6 métricas 0.
+C1-E002: OOF 0.5608; 5 folds; delta máximo das 6 métricas 0.
+C1-E001-oof.csv: 20000 previsões; delta absoluto máximo 0; bytes idênticos: True.
+C1-E002-oof.csv: 20000 previsões; delta absoluto máximo 0; bytes idênticos: True.
+Trabalho 2: partições SHA-256 7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2.
+C2-E001: OOF 6.931803376972034; 5 folds; delta máximo das 6 métricas 0.
+C2-E002: OOF 3.724167470244379; 5 folds; delta máximo das 6 métricas 0.
+C2-E001-oof.csv: 4683 previsões; delta absoluto máximo 0; bytes idênticos: True.
+C2-E002-oof.csv: 4683 previsões; delta absoluto máximo 0; bytes idênticos: True.
+Originais da S004 preservados byte a byte.

@@ -1,0 +1,2 @@
+C2-E012: {'rmspe_referência': 3.7241674702443786, 'rmspe_enriquecida': 3.662193954257551, 'rmspe_recombinada': 3.6621860131223434}; sem chave: {'n': 28, 'rmspe_referência': 0.3778794388187203, 'rmspe_enriquecida': 0.39053909043449353, 'rmspe_recombinada': 0.3778794388187203}
+C2-E013: {'rmspe_referência': 4.703437850782732, 'rmspe_enriquecida': 4.125031319523287, 'rmspe_recombinada': 4.124922903440642}; sem chave: {'n': 28, 'rmspe_referência': 0.4632245880359477, 'rmspe_enriquecida': 0.6034650403625956, 'rmspe_recombinada': 0.4632245880359477}

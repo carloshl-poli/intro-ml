@@ -1,0 +1,212 @@
+{
+  "ambiente": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "treino_sha256": "4b3445829ab751c6f2354cfda45aec8b39543d6c388935fa81b818f780e8c57b",
+  "crosswalk_sha256": "f7f09c8fba34a16474bfedf5c9350a12e74187d6037638396f19722aac41d7ff",
+  "código_sha256": {
+    "boosting_imoveis_s010.py": "b1a5d1d430b56b234406742157774ba8b9ded3cc111ea9e70c44f59f291ff69f",
+    "dados.py": "d28065c29278a9ef2fcdbfb15af3537e37ec75a7f22d2f062a3e3c750ab4a188",
+    "baselines.py": "5e44e22cf19ac284f57179b8ea64d836b755e5e3de19aac80f4f38e91ba0a04d",
+    "s006.py": "0bf77c328c43999b20477c92010058e7a10aa66c92236032be6cdfafdae7a308",
+    "piloto_censo_s008.py": "de7431844e8550943b49e27a319fa7f66d213dcf07e1860f11ddff5c0d6f6d7e"
+  },
+  "parâmetros": {
+    "learning_rate": 0.05,
+    "max_iter": 150,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261211
+  },
+  "atributos": [
+    "tipo",
+    "bairro",
+    "tipo_vendedor",
+    "quartos",
+    "suites",
+    "vagas",
+    "area_util",
+    "area_extra",
+    "churrasqueira",
+    "estacionamento",
+    "piscina",
+    "playground",
+    "quadra",
+    "s_festas",
+    "s_jogos",
+    "s_ginastica",
+    "sauna",
+    "vista_mar"
+  ],
+  "experimentos": {
+    "C2-E014": {
+      "painel": "principais",
+      "referência": "C2-E002",
+      "rmspe_referência": 3.7241674702443786,
+      "referência_oof_sha256": "4a4b505f1010d9b7456868f222c670211b1a1e2093948810110423abe5e20681",
+      "partições_sha256": "7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2",
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3815,
+          "n_validação": 868,
+          "métrica": 0.24752966269973095,
+          "tempo_segundos": 0.4318867540005158,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.054689610166138415
+        },
+        {
+          "fold": 2,
+          "n_treino": 3790,
+          "n_validação": 893,
+          "métrica": 0.28563652585957205,
+          "tempo_segundos": 0.4136701910001648,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.06903240773915464
+        },
+        {
+          "fold": 3,
+          "n_treino": 3679,
+          "n_validação": 1004,
+          "métrica": 9.284959410740456,
+          "tempo_segundos": 0.41364042599980166,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9992797661311857
+        },
+        {
+          "fold": 4,
+          "n_treino": 3708,
+          "n_validação": 975,
+          "métrica": 0.26382732367139256,
+          "tempo_segundos": 0.42735790300048393,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.03489522285913255
+        },
+        {
+          "fold": 5,
+          "n_treino": 3740,
+          "n_validação": 943,
+          "métrica": 0.26225446940146896,
+          "tempo_segundos": 0.4229535610002131,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.044175167552696425
+        }
+      ],
+      "média": 2.068841478474524,
+      "dp_amostral": 4.033955483333712,
+      "oof": 4.305593212618354,
+      "tempo_segundos": 2.1095088350011792,
+      "delta_oof": 0.5814257423739755,
+      "rmspe_sem_750_apenas_diagnóstico": 0.2618826433230517,
+      "delta_sem_750_apenas_diagnóstico": -0.1556709828983805,
+      "previsão_preço_750": 221322.65776903552,
+      "contribuição_quadrática_preço_750": 86492.97307608191,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 4.318472758681848,
+          "rmspe_referência": 3.7352362100380163
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.26846094707603757,
+          "rmspe_referência": 0.3778794388187203
+        }
+      },
+      "delta_por_fold": [
+        -0.05330770302139207,
+        -0.15824978463647543,
+        1.2784280342887815,
+        -0.21592281432918825,
+        -0.08026360013430967
+      ]
+    },
+    "C2-E015": {
+      "painel": "auxiliares",
+      "referência": "C2-E008",
+      "rmspe_referência": 4.703437850782732,
+      "referência_oof_sha256": "fcd811f8a9049d52f9cb1582ce1731e856ab95f4d07329404fe12424997b99d5",
+      "partições_sha256": "425486a5b641308e08cbce52ede541c6389073885d70399f2c0fe0b6a0756117",
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3033,
+          "n_validação": 1650,
+          "métrica": 0.2771808635638038,
+          "tempo_segundos": 0.37653259499984415,
+          "menor_preço_real": 154000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.01061537072904182
+        },
+        {
+          "fold": 2,
+          "n_treino": 3924,
+          "n_validação": 759,
+          "métrica": 11.286366996659432,
+          "tempo_segundos": 0.36667611400025635,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9993186575586078
+        },
+        {
+          "fold": 3,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.2443954407115909,
+          "tempo_segundos": 0.37673531800010096,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.06792312811606675
+        },
+        {
+          "fold": 4,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.2680289523221601,
+          "tempo_segundos": 0.39026282299982995,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.043985357937582834
+        },
+        {
+          "fold": 5,
+          "n_treino": 3925,
+          "n_validação": 758,
+          "métrica": 0.27238463962131915,
+          "tempo_segundos": 0.37022243199953664,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.03470326403506994
+        }
+      ],
+      "média": 2.4696713785756605,
+      "dp_amostral": 4.928698805624445,
+      "oof": 4.5503737252325465,
+      "tempo_segundos": 1.880429281999568,
+      "delta_oof": -0.1530641255501859,
+      "rmspe_sem_750_apenas_diagnóstico": 0.27286904556777297,
+      "delta_sem_750_apenas_diagnóstico": -0.1357894767096126,
+      "previsão_preço_750": 233874.71451623063,
+      "contribuição_quadrática_preço_750": 96617.12447693161,
+      "por_cobertura": {
+        "com_chave": {
+          "n": 4655,
+          "rmspe": 4.563998343814442,
+          "rmspe_referência": 4.7174255224240245
+        },
+        "sem_chave": {
+          "n": 28,
+          "rmspe": 0.2469860957993181,
+          "rmspe_referência": 0.4632245880359477
+        }
+      },
+      "delta_por_fold": [
+        -0.08168236967397147,
+        -0.36314008782364127,
+        -0.22274104443475842,
+        -0.07991221505004847,
+        -0.1329460207108316
+      ]
+    }
+  }
+}

@@ -46,3 +46,7 @@ Os arquivos oficiais somam cerca de **3,2 MB descompactados**. Pelo volume de da
 ## Resultados da primeira etapa
 
 [Relatório de EDA](eda.md) · [Diagnóstico geográfico](diagnostico-geografico.md) · [Validação e baselines](baselines.md) · [Histórico de experimentos](experimentos.md) · [Reprodução](../README.md#reprodução-da-primeira-etapa)
+
+## Sessão S006
+
+[Ablação de UF de residência](ablacao-uf-s006.md)

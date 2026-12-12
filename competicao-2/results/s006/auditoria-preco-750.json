@@ -1,0 +1,32 @@
+{
+  "casos_preço_750": 1,
+  "segundo_menor_preço": 90000.0,
+  "comparáveis": {
+    "regra": "Mesmo rótulo normalizado, tipo e área útil dentro de ±10%, outros registros de treino",
+    "n": 5,
+    "mediana": 280000.0
+  },
+  "experimentos_s004": {
+    "C2-E001": {
+      "fold_preço_750": 3,
+      "previsão_preço_750": 353471.9209279188,
+      "rmspe_oof_oficial": 6.9318033769720335,
+      "rmspe_oof_apenas_diagnóstico": 0.9055625894312791,
+      "rmspe_fold_oficial": 14.850480390644131,
+      "rmspe_fold_apenas_diagnóstico": 0.48986381235169096,
+      "fração_sq_oof_preço_750": 0.9829371439734756,
+      "fração_sq_fold_preço_750": 0.9989129815109978
+    },
+    "C2-E002": {
+      "fold_preço_750": 3,
+      "previsão_preço_750": 190685.4795133106,
+      "rmspe_oof_oficial": 3.7241674702443786,
+      "rmspe_oof_apenas_diagnóstico": 0.4175536262214322,
+      "rmspe_fold_oficial": 8.006531376451674,
+      "rmspe_fold_apenas_diagnóstico": 0.47548564205402866,
+      "fração_sq_oof_preço_750": 0.9874317918064262,
+      "fração_sq_fold_preço_750": 0.9964766708652686
+    }
+  },
+  "partições_originais_sha256": "7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2"
+}

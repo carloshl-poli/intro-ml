@@ -1,0 +1,11 @@
+C2-E016: OOF=3.68320748 média=1.89229934 DP=3.36968996 tempo=0.217s
+C2-E017: OOF=3.68079789 média=1.89057256 DP=3.36781597 tempo=0.266s
+C2-E018: OOF=4.65688647 média=2.61515852 DP=4.98647599 tempo=0.206s
+C2-E019: OOF=4.65477471 média=2.61397534 DP=4.98418921 tempo=0.271s
+Quatro OOF reproduzidas byte a byte.
+C2-E016: 4683 OOF positivas e métricas recalculadas nos cinco folds.
+C2-E017: 4683 OOF positivas e métricas recalculadas nos cinco folds.
+C2-E018: 4683 OOF positivas e métricas recalculadas nos cinco folds.
+C2-E019: 4683 OOF positivas e métricas recalculadas nos cinco folds.
+Vocabulário ignora um termo exclusivo da validação e IDF confere com os documentos do treino.
+Hashes dos originais das duas competições, partições e baselines verificadas.
