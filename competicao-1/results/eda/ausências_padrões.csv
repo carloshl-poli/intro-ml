@@ -1,0 +1,41 @@
+partição,campos_ausentes,linhas
+treino,estado_onde_trabalha + codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,3429
+treino,estado_onde_trabalha + codigo_area_telefone_trabalho,3264
+treino,profissao_companheiro + grau_instrucao_companheiro,1719
+treino,estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + ocupacao + profissao_companheiro + grau_instrucao_companheiro,1307
+treino,nenhum,1206
+treino,codigo_area_telefone_residencial + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,767
+treino,codigo_area_telefone_residencial + estado_onde_trabalha + codigo_area_telefone_trabalho,713
+treino,codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,570
+treino,estado_onde_trabalha + codigo_area_telefone_trabalho + grau_instrucao_companheiro,548
+treino,estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + profissao_companheiro + grau_instrucao_companheiro,408
+treino,codigo_area_telefone_trabalho,407
+treino,codigo_area_telefone_residencial + profissao_companheiro + grau_instrucao_companheiro,389
+treino,grau_instrucao_companheiro,343
+treino,estado_onde_nasceu + estado_onde_trabalha + codigo_area_telefone_trabalho,309
+treino,estado_onde_nasceu,307
+treino,meses_na_residencia + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,285
+treino,codigo_area_telefone_residencial + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + ocupacao + profissao_companheiro + grau_instrucao_companheiro,241
+treino,meses_na_residencia + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + ocupacao + profissao_companheiro + grau_instrucao_companheiro,225
+treino,estado_onde_trabalha + profissao_companheiro + grau_instrucao_companheiro,222
+treino,codigo_area_telefone_residencial,220
+teste,estado_onde_trabalha + codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,891
+teste,estado_onde_trabalha + codigo_area_telefone_trabalho,878
+teste,profissao_companheiro + grau_instrucao_companheiro,437
+teste,estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + ocupacao + profissao_companheiro + grau_instrucao_companheiro,318
+teste,nenhum,291
+teste,codigo_area_telefone_residencial + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,198
+teste,codigo_area_telefone_residencial + estado_onde_trabalha + codigo_area_telefone_trabalho,148
+teste,codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,124
+teste,estado_onde_trabalha + codigo_area_telefone_trabalho + grau_instrucao_companheiro,122
+teste,estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + profissao_companheiro + grau_instrucao_companheiro,108
+teste,grau_instrucao_companheiro,102
+teste,meses_na_residencia + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao_companheiro + grau_instrucao_companheiro,99
+teste,estado_onde_nasceu + estado_onde_trabalha + codigo_area_telefone_trabalho,98
+teste,codigo_area_telefone_trabalho,95
+teste,codigo_area_telefone_residencial + profissao_companheiro + grau_instrucao_companheiro,90
+teste,estado_onde_nasceu,69
+teste,meses_na_residencia + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + ocupacao + profissao_companheiro + grau_instrucao_companheiro,54
+teste,codigo_area_telefone_residencial,54
+teste,estado_onde_trabalha + profissao_companheiro + grau_instrucao_companheiro,52
+teste,codigo_area_telefone_residencial + estado_onde_trabalha + codigo_area_telefone_trabalho + profissao + ocupacao + profissao_companheiro + grau_instrucao_companheiro,51

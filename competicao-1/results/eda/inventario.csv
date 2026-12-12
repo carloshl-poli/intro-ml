@@ -1,0 +1,43 @@
+campo,tipo,descrição,domínio_documentado,nota_documentada,granularidade,presentes_treino,ausentes_treino,cardinalidade_treino,presentes_teste,ausentes_teste,cardinalidade_teste,níveis_exclusivos_teste,linhas_com_nível_exclusivo_teste
+id_solicitante,identificador,número sequencial de identificação do solicitante,1-20000,1-20000 no conjunto de treinamento e 20001-25000 no conjunto de teste,,20000,0,20000,5000,0,5000,,
+produto_solicitado,categoria,"produto solicitado (cartão de crédito, empréstimo pessoal, empréstimo consignado)","código numérico 1,2 ou 7",O significado dos códigos não foi informado pelo proprietário dos dados.,,20000,0,3,5000,0,3,0,0
+dia_vencimento,categoria,dia_do_vencimento da fatura do cartão ou das parcelas do empréstimo,"1,5,10,15,20,25",,,20000,0,6,5000,0,6,0,0
+forma_envio_solicitacao,categoria,"forma de envio da solicitação de crédito (internet, correio, ou atendimento presencial)","internet, correio, presencial",,,20000,0,3,5000,0,3,0,0
+tipo_endereco,categoria,tipo de endereço para correspondência informado pelo solicitante,"1 = residencial, 2 = outro",,,20000,0,2,5000,0,2,0,0
+sexo,categoria,sexo do solicitante,"M = masculino, F = feminino, N = não informado","Há registros com esse campo vazio. Sugiro preenchê-los com ""N"".",,19968,32,2,4992,8,2,0,0
+idade,numérico,idade do solicitante na época da solicitação,,,,20000,0,84,5000,0,77,,
+estado_civil,categoria,estado civil do solicitante,"0,1,2,3,4,5,6,7 (codificação não informada)",O significado dos códigos não foi informado pelo proprietário dos dados.,,20000,0,8,5000,0,8,0,0
+qtde_dependentes,numérico,quantidade de dependentes informada pelo solicitante,valor numérico inteiro,,,20000,0,15,5000,0,12,,
+grau_instrucao,categoria,"grau de instrução do solicitante, numa escala crescente de 0 a 5","0,1,2,3,4,5","Por possível falha na extração, esta coluna veio totalmente preenchida com zeros. Recomendo ignorá-la.",,20000,0,1,5000,0,1,0,0
+nacionalidade,categoria,nacionalidade do solicitante (estrangeiro/brasileiro/naturalizado),"0 = estrangeiro, 1 = brasileiro, 2 = naturalizado",,,20000,0,3,5000,0,3,0,0
+estado_onde_nasceu,categoria,estado onde o solicitante nasceu ou se naturalizou,siglas de estados brasileiros,"Em alguns registros este campo está vazio ou preenchido com ""XX"".",UF de nascimento,19178,822,27,4790,210,27,0,0
+estado_onde_reside,categoria,estado onde o solicitante reside,siglas de estados brasileiros,,UF de residência,20000,0,27,5000,0,27,0,0
+possui_telefone_residencial,indicador,indica se o solicitante possui telefone residencial,"Y = sim, N = não",,,20000,0,2,5000,0,2,0,0
+codigo_area_telefone_residencial,categoria,pseudocódigo identificador de área do telefone residencial (não é DDD),código numérico,O significado dos códigos não foi informado pelo proprietário dos dados.,código opaco do telefone residencial,16466,3534,80,4181,819,74,6,6
+tipo_residencia,categoria,"tipo de residência do solicitante (própria, financiada, alugada, com os pais, etc.)","0,1,2,3,4,5",O significado dos códigos não foi informado pelo proprietário dos dados.,,19464,536,6,4875,125,6,0,0
+meses_na_residencia,numérico,"tempo em que reside no endereço informado, em meses",valor numérico inteiro,,,18550,1450,76,4638,362,64,,
+possui_telefone_celular,indicador,indica se o solicitante possui telefone celular,"Y = sim, N = não","Por possível falha na extração, esta coluna veio totalmente preenchida com ""N"". Recomendo ignorá-la.",,20000,0,1,5000,0,1,0,0
+possui_email,indicador,indica se o solicitante possui e-mail,"0 = não possui, 1 = possui",,,20000,0,2,5000,0,2,0,0
+renda_mensal_regular,numérico,renda mensal regular do solicitante,valor financeiro em reais,,,20000,0,3031,5000,0,1342,,
+renda_extra,numérico,renda mensal extra/eventual do solicitante,valor financeiro em reais,,,20000,0,284,5000,0,93,,
+possui_cartao_visa,indicador,indica se o solicitante possui cartão VISA,"0 = não possui, 1 = possui",,,20000,0,2,5000,0,2,0,0
+possui_cartao_mastercard,indicador,indica se o solicitante possui cartão MASTERCARD,"0 = não possui, 1 = possui",,,20000,0,2,5000,0,2,0,0
+possui_cartao_diners,indicador,indica se o solicitante possui cartão DINERS,"0 = não possui, 1 = possui",,,20000,0,2,5000,0,2,0,0
+possui_cartao_amex,indicador,indica se o solicitante possui cartão AMEX,"0 = não possui, 1 = possui",,,20000,0,2,5000,0,2,0,0
+possui_outros_cartoes,indicador,indica se o solicitante possui outros cartões de crédito,"0 = não possui, 1 = possui",,,20000,0,2,5000,0,2,0,0
+qtde_contas_bancarias,numérico,indica a quantidade de contas bancárias que o solicitante possui,valor numérico inteiro,,,20000,0,3,5000,0,3,,
+qtde_contas_bancarias_especiais,numérico,indica a quantidade de contas bancárias especiais que o solicitante possui,valor numérico inteiro,Conteúdo aparentemente idêntico ao campo anterior. Recomendo ignorar.,,20000,0,3,5000,0,3,,
+valor_patrimonio_pessoal,numérico,valor total dos bens móveis e imóveis em nome do solicitante,valor financeiro em reais,,,20000,0,94,5000,0,53,,
+possui_carro,indicador,indica se o solicitante possui automóvel próprio,"0 = não possui, 1 = possui",,,20000,0,2,5000,0,2,0,0
+vinculo_formal_com_empresa,indicador,indica se o solicitante comprovou vínculo formal de trabalho em empresa,"Y = sim, N = não",,,20000,0,2,5000,0,2,0,0
+estado_onde_trabalha,categoria,estado onde o solicitante trabalha,siglas de estados brasileiros,"Existem registros não preenchidos, mesmo quando o solicitante comprova vínculo com empresa.",UF de trabalho,6427,13573,27,1567,3433,27,0,0
+possui_telefone_trabalho,indicador,indica se o solicitante possui telefone profissional,"Y = sim, N = não",,,20000,0,2,5000,0,2,0,0
+codigo_area_telefone_trabalho,categoria,pseudocódigo identificador de área do telefone residencial (não é DDD),código numérico,O significado dos códigos não foi informado pelo proprietário dos dados.,código opaco do telefone de trabalho,5475,14525,76,1339,3661,66,1,1
+meses_no_trabalho,numérico,"tempo em que trabalha no local informado, em meses",valor numérico inteiro,"Vasta maioria com valor zero, mesmo quando o solicitante comprova vínculo com empresa.",,20000,0,13,5000,0,6,,
+profissao,categoria,profissão do solicitante,código numérico de 0 a 18,O significado dos códigos não foi informado pelo proprietário dos dados. Existem registros preechidos com NULL,,16903,3097,18,4238,762,17,1,1
+ocupacao,categoria,"ocupação do solicitante (funcionário de empresa pública/privada, autônomo, empresário, etc.)",código numérico de 0 a 5,O significado dos códigos não foi informado pelo proprietário dos dados. Existem registros preechidos com NULL,,17022,2978,6,4310,690,6,0,0
+profissao_companheiro,categoria,profissão do cônjuge ou companheiro do solicitante,código numérico de 0 a 18,O significado dos códigos não foi informado pelo proprietário dos dados. Existem registros preechidos com NULL,,8486,11514,14,2113,2887,11,2,3
+grau_instrucao_companheiro,categoria,"grau de instrução do cônjuge ou companheiro do solicitante, numa escala crescente de 0 a 5","0,1,2,3,4,5",Existem registros preechidos com NULL,,7140,12860,6,1790,3210,6,0,0
+local_onde_reside,categoria,código do local onde o solicitante reside (3 dígitos mais significativos do CEP),código numérico de 3 dígitos,,prefixo de três dígitos do CEP residencial,20000,0,743,5000,0,602,18,22
+local_onde_trabalha,categoria,código do local onde o solicitante trabalha (3 dígitos mais significativos do CEP),código numérico de 3 dígitos,,prefixo de três dígitos do CEP de trabalho,20000,0,743,5000,0,602,18,22
+inadimplente,alvo,variável-alvo a ser predita pelo modelo,"0 = bom pagador, 1 = inadimplente",,,20000,0,2,,,,,

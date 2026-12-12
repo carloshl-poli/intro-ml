@@ -1,0 +1,117 @@
+{
+  "arquivos_sha256": {
+    "conjunto_de_teste.csv": "fe19b3819a271093db7a8e03aa0e4c2af2dd9faf51ef7d46e25c41ce9c38a7af",
+    "conjunto_de_treinamento.csv": "883349f6415e1e5f89550de5c78694a05642857d8488cd249397e34b153fbbe0",
+    "dicionario_de_dados.xlsx": "08f558fd5beec52ee7adcc9410da6766b7cecbbf58bda04a1232ccf181113611",
+    "exemplo_arquivo_respostas.csv": "4b9f687dd78e87ebb5893457d706314cc231cfa822df519289e87f01e0894862"
+  },
+  "treino_dimensão": [
+    20000,
+    42
+  ],
+  "teste_dimensão": [
+    5000,
+    41
+  ],
+  "id_repetido_treino": 0,
+  "id_repetido_teste": 0,
+  "ids_em_comum": 0,
+  "assinaturas_em_comum": 0,
+  "linhas_teste_com_assinatura_no_treino": 0,
+  "duplicatas_treino": {
+    "grupos_repetidos": 1,
+    "linhas_em_grupos_repetidos": 2,
+    "linhas_excedentes": 1,
+    "maior_grupo": 2,
+    "grupos_com_alvos_distintos": 0
+  },
+  "duplicatas_teste": {
+    "grupos_repetidos": 0,
+    "linhas_em_grupos_repetidos": 0,
+    "linhas_excedentes": 0,
+    "maior_grupo": 1,
+    "grupos_com_alvos_distintos": 0
+  },
+  "grupos_para_validação": {
+    "grupos_repetidos": 1,
+    "linhas_em_grupos_repetidos": 2,
+    "linhas_excedentes": 1,
+    "maior_grupo": 2,
+    "grupos_com_alvos_distintos": 0
+  },
+  "constantes_treino": [
+    "grau_instrucao",
+    "possui_telefone_celular"
+  ],
+  "colunas_idênticas_treino": [
+    [
+      "qtde_contas_bancarias",
+      "qtde_contas_bancarias_especiais"
+    ],
+    [
+      "local_onde_reside",
+      "local_onde_trabalha"
+    ]
+  ],
+  "alvo_treino": {
+    "0": 10000,
+    "1": 10000
+  },
+  "alvo_por_quintil_da_ordem": [
+    {
+      "n": 4000,
+      "média": 0.48025,
+      "mediana": 0.0
+    },
+    {
+      "n": 4000,
+      "média": 0.50125,
+      "mediana": 1.0
+    },
+    {
+      "n": 4000,
+      "média": 0.501,
+      "mediana": 1.0
+    },
+    {
+      "n": 4000,
+      "média": 0.51225,
+      "mediana": 1.0
+    },
+    {
+      "n": 4000,
+      "média": 0.50525,
+      "mediana": 1.0
+    }
+  ],
+  "geografia": {
+    "treino": {
+      "uf_inválidas": {
+        "estado_onde_nasceu": 0,
+        "estado_onde_reside": 0,
+        "estado_onde_trabalha": 0
+      },
+      "prefixos_formato_inválido": {
+        "local_onde_reside": 0,
+        "local_onde_trabalha": 0
+      },
+      "prefixos_residência_trabalho_iguais": 20000,
+      "vínculo_formal_sem_uf_trabalho": 2745,
+      "prefixos_residenciais_com_mais_de_uma_uf": 251
+    },
+    "teste": {
+      "uf_inválidas": {
+        "estado_onde_nasceu": 0,
+        "estado_onde_reside": 0,
+        "estado_onde_trabalha": 0
+      },
+      "prefixos_formato_inválido": {
+        "local_onde_reside": 0,
+        "local_onde_trabalha": 0
+      },
+      "prefixos_residência_trabalho_iguais": 5000,
+      "vínculo_formal_sem_uf_trabalho": 690,
+      "prefixos_residenciais_com_mais_de_uma_uf": 105
+    }
+  }
+}

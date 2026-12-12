@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "scikit-learn": {
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "computedHash": "072badf63201170ce6ffde828585222bca78b5551cf8e02e10bb8430ab602f1b",
+      "installMode": "copy",
+      "skillPath": "skills/scikit-learn/SKILL.md",
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

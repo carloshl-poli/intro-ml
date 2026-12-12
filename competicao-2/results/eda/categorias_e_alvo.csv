@@ -1,0 +1,13 @@
+campo,níveis_com_pelo_menos_50_registros,estatística,mínimo,máximo,amplitude
+bairro,22,mediana do preço,249500.0,1135000.0,885500.0
+vista_mar,2,mediana do preço,500000.0,1100000.0,600000.0
+tipo,2,mediana do preço,500000.0,800000.0,300000.0
+sauna,2,mediana do preço,500000.0,650000.0,150000.0
+quadra,2,mediana do preço,510000.0,600000.0,90000.0
+tipo_vendedor,2,mediana do preço,450000.0,520000.0,70000.0
+estacionamento,2,mediana do preço,450000.0,520000.0,70000.0
+piscina,2,mediana do preço,480000.0,550000.0,70000.0
+s_ginastica,2,mediana do preço,464239.0,515000.0,50761.0
+churrasqueira,2,mediana do preço,500000.0,550000.0,50000.0
+s_festas,2,mediana do preço,480000.0,525000.0,45000.0
+playground,2,mediana do preço,510000.0,530000.0,20000.0

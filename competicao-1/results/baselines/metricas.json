@@ -1,0 +1,141 @@
+{
+  "métrica": "Accuracy",
+  "ambiente": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "treino_sha256": "883349f6415e1e5f89550de5c78694a05642857d8488cd249397e34b153fbbe0",
+  "partições_sha256": "c5bab0deb746e81c9429cd5628e2c8a62d0d4c60697ec7526467ba87cae08a3c",
+  "código_sha256": {
+    "baselines.py": "5e44e22cf19ac284f57179b8ea64d836b755e5e3de19aac80f4f38e91ba0a04d",
+    "dados.py": "d28065c29278a9ef2fcdbfb15af3537e37ec75a7f22d2f062a3e3c750ab4a188"
+  },
+  "atributos_modelo_convencional": [
+    "produto_solicitado",
+    "dia_vencimento",
+    "forma_envio_solicitacao",
+    "tipo_endereco",
+    "qtde_dependentes",
+    "possui_telefone_residencial",
+    "tipo_residencia",
+    "meses_na_residencia",
+    "possui_email",
+    "renda_mensal_regular",
+    "renda_extra",
+    "possui_cartao_visa",
+    "possui_cartao_mastercard",
+    "possui_cartao_diners",
+    "possui_cartao_amex",
+    "possui_outros_cartoes",
+    "qtde_contas_bancarias",
+    "valor_patrimonio_pessoal",
+    "possui_carro",
+    "vinculo_formal_com_empresa",
+    "possui_telefone_trabalho",
+    "meses_no_trabalho",
+    "profissao",
+    "ocupacao"
+  ],
+  "experimentos": {
+    "C1-E001": {
+      "modelo": "DummyClassifier(strategy=most_frequent)",
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.5,
+          "tempo_segundos": 0.009076081973034889,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 2,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.5,
+          "tempo_segundos": 0.0070863379805814475,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 3,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.5,
+          "tempo_segundos": 0.006185136997373775,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 4,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.5,
+          "tempo_segundos": 0.005600702977972105,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 5,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.5,
+          "tempo_segundos": 0.005455962993437424,
+          "prevalência_validação": 0.5
+        }
+      ],
+      "média": 0.5,
+      "dp_amostral": 0.0,
+      "oof": 0.5,
+      "tempo_segundos": 0.03340422292239964
+    },
+    "C1-E002": {
+      "modelo": "LogisticRegression(C=1, solver=lbfgs, max_iter=1000)",
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.55625,
+          "tempo_segundos": 0.19696096298866905,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 2,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.55825,
+          "tempo_segundos": 0.2063275839900598,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 3,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.564,
+          "tempo_segundos": 0.26299162200302817,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 4,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.5575,
+          "tempo_segundos": 0.24602780499844812,
+          "prevalência_validação": 0.5
+        },
+        {
+          "fold": 5,
+          "n_treino": 16000,
+          "n_validação": 4000,
+          "métrica": 0.568,
+          "tempo_segundos": 0.23408552902401425,
+          "prevalência_validação": 0.5
+        }
+      ],
+      "média": 0.5608000000000001,
+      "dp_amostral": 0.005004373087610441,
+      "oof": 0.5608,
+      "tempo_segundos": 1.1463935030042194
+    }
+  }
+}

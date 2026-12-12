@@ -1,0 +1,145 @@
+{
+  "métrica": "RMSPE",
+  "ambiente": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "treino_sha256": "4b3445829ab751c6f2354cfda45aec8b39543d6c388935fa81b818f780e8c57b",
+  "partições_sha256": "7e54b6bf0b969a22a565a56063604334877207d0e306f4d2212bb30a4c77a9a2",
+  "código_sha256": {
+    "baselines.py": "5e44e22cf19ac284f57179b8ea64d836b755e5e3de19aac80f4f38e91ba0a04d",
+    "dados.py": "d28065c29278a9ef2fcdbfb15af3537e37ec75a7f22d2f062a3e3c750ab4a188"
+  },
+  "atributos_modelo_convencional": [
+    "tipo",
+    "bairro",
+    "tipo_vendedor",
+    "quartos",
+    "suites",
+    "vagas",
+    "area_util",
+    "area_extra",
+    "churrasqueira",
+    "estacionamento",
+    "piscina",
+    "playground",
+    "quadra",
+    "s_festas",
+    "s_jogos",
+    "s_ginastica",
+    "sauna",
+    "vista_mar"
+  ],
+  "experimentos": {
+    "C2-E001": {
+      "modelo": "DummyRegressor(strategy=mean, peso proporcional a 1/preco²)",
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3815,
+          "n_validação": 868,
+          "métrica": 0.9890803347129078,
+          "tempo_segundos": 0.00231143701239489,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.0011774623338947495
+        },
+        {
+          "fold": 2,
+          "n_treino": 3790,
+          "n_validação": 893,
+          "métrica": 0.9889487553544228,
+          "tempo_segundos": 0.001021822972688824,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.0011430056329585936
+        },
+        {
+          "fold": 3,
+          "n_treino": 3679,
+          "n_validação": 1004,
+          "métrica": 14.850480390644131,
+          "tempo_segundos": 0.0007578280055895448,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9989129815109978
+        },
+        {
+          "fold": 4,
+          "n_treino": 3708,
+          "n_validação": 975,
+          "métrica": 0.9891723855862209,
+          "tempo_segundos": 0.0006576059968210757,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.001048200543634639
+        },
+        {
+          "fold": 5,
+          "n_treino": 3740,
+          "n_validação": 943,
+          "métrica": 0.9889306428042706,
+          "tempo_segundos": 0.0006650149880442768,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.001084285273265565
+        }
+      ],
+      "média": 3.7613225018203904,
+      "dp_amostral": 6.199027713950801,
+      "oof": 6.9318033769720335,
+      "tempo_segundos": 0.005413708975538611
+    },
+    "C2-E002": {
+      "modelo": "Ridge(alpha=1, solver=lsqr) no log do preço",
+      "folds": [
+        {
+          "fold": 1,
+          "n_treino": 3815,
+          "n_validação": 868,
+          "métrica": 0.300837365721123,
+          "tempo_segundos": 0.041794700984610245,
+          "menor_preço_real": 90000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.05146737150944354
+        },
+        {
+          "fold": 2,
+          "n_treino": 3790,
+          "n_validação": 893,
+          "métrica": 0.4438863104960475,
+          "tempo_segundos": 0.03605808599968441,
+          "menor_preço_real": 120000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.2968615490232701
+        },
+        {
+          "fold": 3,
+          "n_treino": 3679,
+          "n_validação": 1004,
+          "métrica": 8.006531376451674,
+          "tempo_segundos": 0.03842507000081241,
+          "menor_preço_real": 750.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.9964766708652686
+        },
+        {
+          "fold": 4,
+          "n_treino": 3708,
+          "n_validação": 975,
+          "métrica": 0.4797501380005808,
+          "tempo_segundos": 0.042098659003386274,
+          "menor_preço_real": 100000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.37801578374340683
+        },
+        {
+          "fold": 5,
+          "n_treino": 3740,
+          "n_validação": 943,
+          "métrica": 0.3425180695357786,
+          "tempo_segundos": 0.03497457900084555,
+          "menor_preço_real": 98000.0,
+          "fração_do_maior_erro_quadrático_relativo": 0.09066943275234025
+        }
+      ],
+      "média": 1.9147046520410407,
+      "dp_amostral": 3.406210950583399,
+      "oof": 3.7241674702443786,
+      "tempo_segundos": 0.1933510949893389
+    }
+  }
+}

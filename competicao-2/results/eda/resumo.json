@@ -1,0 +1,94 @@
+{
+  "arquivos_sha256": {
+    "conjunto_de_teste.csv": "67c836d227a97882c036fcf35045ff8d3f4fb420fefd6e70671a67641f20c3d9",
+    "conjunto_de_treinamento.csv": "4b3445829ab751c6f2354cfda45aec8b39543d6c388935fa81b818f780e8c57b",
+    "exemplo_arquivo_respostas.csv": "ce147f3e87f8c782faef9f50861cf6c8e4b7c71f7b3f77b8de8a37379e2a51cd"
+  },
+  "treino_dimensão": [
+    4683,
+    21
+  ],
+  "teste_dimensão": [
+    2000,
+    20
+  ],
+  "id_repetido_treino": 0,
+  "id_repetido_teste": 0,
+  "ids_em_comum": 0,
+  "assinaturas_em_comum": 349,
+  "linhas_teste_com_assinatura_no_treino": 433,
+  "duplicatas_treino": {
+    "grupos_repetidos": 430,
+    "linhas_em_grupos_repetidos": 1061,
+    "linhas_excedentes": 631,
+    "maior_grupo": 9,
+    "grupos_com_alvos_distintos": 383
+  },
+  "duplicatas_teste": {
+    "grupos_repetidos": 102,
+    "linhas_em_grupos_repetidos": 230,
+    "linhas_excedentes": 128,
+    "maior_grupo": 5,
+    "grupos_com_alvos_distintos": 0
+  },
+  "grupos_para_validação": {
+    "grupos_repetidos": 696,
+    "linhas_em_grupos_repetidos": 2290,
+    "linhas_excedentes": 1594,
+    "maior_grupo": 19,
+    "grupos_com_alvos_distintos": 653
+  },
+  "constantes_treino": [],
+  "colunas_idênticas_treino": [],
+  "alvo_treino": {
+    "min": 750.0,
+    "p01": 170000.0,
+    "p25": 355000.0,
+    "mediana": 515000.0,
+    "p75": 830000.0,
+    "p99": 3328151.0,
+    "max": 630000000.0,
+    "média": 927705.3051740337,
+    "desvio": 10504945.054586936,
+    "zeros": 0,
+    "negativos": 0,
+    "fora_3_iqr": 149
+  },
+  "alvo_por_quintil_da_ordem": [
+    {
+      "n": 937,
+      "média": 1380786.7257203842,
+      "mediana": 520000.0
+    },
+    {
+      "n": 937,
+      "média": 696984.5122732124,
+      "mediana": 480000.0
+    },
+    {
+      "n": 937,
+      "média": 777413.6851654216,
+      "mediana": 515000.0
+    },
+    {
+      "n": 936,
+      "média": 736118.6165918803,
+      "mediana": 540000.0
+    },
+    {
+      "n": 936,
+      "média": 1047145.9893162394,
+      "mediana": 520000.0
+    }
+  ],
+  "geografia": {
+    "bairros_treino": 66,
+    "bairros_teste": 56,
+    "bairros_total": 69,
+    "bairros_só_no_teste": 3,
+    "linhas_bairros_só_no_teste": 4,
+    "texto_nenhum_treino": 986,
+    "texto_nenhum_teste": 382,
+    "texto_nenhum_com_indicador_treino": 0
+  }
+}
